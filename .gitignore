@@ -4,3 +4,6 @@ obj/
 *.user
 publish/
 *.zip
+.gradle/
+local.properties
+*.iml
