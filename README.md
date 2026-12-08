@@ -71,14 +71,7 @@ Uruchom wybrane polecenie w terminalu otwartym w głównym folderze repozytorium
     dotnet run --project 12_Ksiazka_Adresowa_OOP/12_Ksiazka_Adresowa_OOP.csproj
     ```
 
-## Aplikacje Android (Java)
-
-Cztery natywne aplikacje Android są osobnymi modułami w folderze `14_Aplikacje_Android` i korzystają wyłącznie z API Androida. Otwórz folder `14_Aplikacje_Android` w Android Studio, poczekaj na synchronizację Gradle i uruchom wybrany moduł (`calculator`, `shoppinglist`, `unitconverter` lub `quiz`) na emulatorze albo urządzeniu. Wymagane są Android Studio, Android SDK Platform 35 i JDK 17. Szczegóły znajdują się w [instrukcji Android](14_Aplikacje_Android/README.md).
-
-- `calculator` — działania +, −, ×, ÷.
-- `shoppinglist` — dodawanie, usuwanie i oznaczanie pozycji; lista jest zapisywana na urządzeniu.
-- `unitconverter` — temperatura, długość i masa.
-- `quiz` — 5 pytań, wynik punktowy i procentowy.
+Aplikacje Android w Javie znajdują się w osobnym repozytorium: [CSharpExercises-Android](https://github.com/Papnachi/CSharpExercises-Android).
 
 ## Aplikacje desktopowe
 
