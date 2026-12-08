@@ -4,7 +4,13 @@ Repozytorium zawiera 12 niezależnych ćwiczeń konsolowych oraz projekt `palind
 
 ## Wymagania
 
-Do uruchamiania kodu źródłowego potrzebny jest .NET 10 SDK.
+Do uruchamiania kodu źródłowego potrzebny jest .NET 10 SDK. Jeśli nie masz go zainstalowanego, otwórz CMD i wpisz:
+
+```cmd
+winget install --id Microsoft.DotNet.SDK.10 -e
+```
+
+Po zakończeniu instalacji zamknij CMD, otwórz nowe okno i sprawdź instalację poleceniem `dotnet --version`.
 
 ## Uruchamianie programu
 
