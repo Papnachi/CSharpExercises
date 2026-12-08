@@ -1,6 +1,6 @@
 # Programy C#
 
-Repozytorium zawiera 12 niezależnych ćwiczeń konsolowych oraz projekt `palindrom`.
+Repozytorium zawiera 12 niezależnych ćwiczeń konsolowych, projekt `palindrom` oraz pięć aplikacji desktopowych.
 
 ## Wymagania
 
@@ -70,6 +70,20 @@ Uruchom wybrane polecenie w terminalu otwartym w głównym folderze repozytorium
     ```powershell
     dotnet run --project 12_Ksiazka_Adresowa_OOP/12_Ksiazka_Adresowa_OOP.csproj
     ```
+
+## Aplikacje desktopowe
+
+Pięć aplikacji graficznych znajduje się osobno w folderze `13_Aplikacje_Desktopowe`. Uruchom wybrane polecenie z głównego folderu repozytorium (Windows; wymagane .NET 10 SDK):
+
+- **Kalkulator:** `dotnet run --project 13_Aplikacje_Desktopowe/Kalkulator/Kalkulator.csproj`
+- **Notatnik:** `dotnet run --project 13_Aplikacje_Desktopowe/Notatnik/Notatnik.csproj`
+- **Lista zadań:** `dotnet run --project 13_Aplikacje_Desktopowe/ListaZadan/ListaZadan.csproj`
+- **Konwerter temperatury:** `dotnet run --project 13_Aplikacje_Desktopowe/KonwerterJednostek/KonwerterJednostek.csproj`
+- **Mini-quiz:** `dotnet run --project 13_Aplikacje_Desktopowe/MiniQuiz/MiniQuiz.csproj`
+
+Możesz też otworzyć `palindrom.slnx` w Visual Studio i uruchomić wybrany projekt desktopowy.
+
+Gotowe aplikacje dla Windows 64-bit pobierzesz z [GitHub Releases v3.0.0](https://github.com/Papnachi/CSharpExercises/releases/tag/v3.0.0). Rozpakuj `CSharpExercises-Desktop-win-x64.zip` i uruchom plik `.exe` wybranej aplikacji. Nie wymaga to instalacji .NET.
 
 ## Gotowe programy dla Windows
 
