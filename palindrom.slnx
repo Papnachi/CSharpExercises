@@ -1,0 +1,15 @@
+<Solution>
+  <Project Path="01_Palindrom/01_Palindrom.csproj" />
+  <Project Path="02_BubbleSort/02_BubbleSort.csproj" />
+  <Project Path="03_Silnia_Fibonacci/03_Silnia_Fibonacci.csproj" />
+  <Project Path="04_Konwerter/04_Konwerter.csproj" />
+  <Project Path="05_Samogloski_Spolgloski/05_Samogloski_Spolgloski.csproj" />
+  <Project Path="06_Suma_Cyfr/06_Suma_Cyfr.csproj" />
+  <Project Path="07_Odwrocenie_Tekstu/07_Odwrocenie_Tekstu.csproj" />
+  <Project Path="08_Zgadnij_Liczbe/08_Zgadnij_Liczbe.csproj" />
+  <Project Path="09_Kalkulator_BMI/09_Kalkulator_BMI.csproj" />
+  <Project Path="10_Licznik_Znakow/10_Licznik_Znakow.csproj" />
+  <Project Path="11_System_Bankowy_OOP/11_System_Bankowy_OOP.csproj" />
+  <Project Path="12_Ksiazka_Adresowa_OOP/12_Ksiazka_Adresowa_OOP.csproj" />
+  <Project Path="palindrom/palindrom.csproj" />
+</Solution>
