@@ -14,22 +14,56 @@ Otwórz `palindrom.slnx` w Visual Studio albo z terminala uruchom wybrany projek
 dotnet run --project 01_Palindrom/01_Palindrom.csproj
 ```
 
-Dostępne ćwiczenia:
+Uruchom wybrane polecenie w terminalu otwartym w głównym folderze repozytorium:
 
-1. `01_Palindrom`
-2. `02_BubbleSort`
-3. `03_Silnia_Fibonacci`
-4. `04_Konwerter`
-5. `05_Samogloski_Spolgloski`
-6. `06_Suma_Cyfr`
-7. `07_Odwrocenie_Tekstu`
-8. `08_Zgadnij_Liczbe`
-9. `09_Kalkulator_BMI`
-10. `10_Licznik_Znakow`
-11. `11_System_Bankowy_OOP`
-12. `12_Ksiazka_Adresowa_OOP`
-
-Każdy projekt można uruchomić osobno, podając jego plik `.csproj` do `dotnet run --project`.
+1. **Palindrom**
+   ```powershell
+   dotnet run --project 01_Palindrom/01_Palindrom.csproj
+   ```
+2. **Bubble Sort**
+   ```powershell
+   dotnet run --project 02_BubbleSort/02_BubbleSort.csproj
+   ```
+3. **Silnia i Fibonacci**
+   ```powershell
+   dotnet run --project 03_Silnia_Fibonacci/03_Silnia_Fibonacci.csproj
+   ```
+4. **Konwerter**
+   ```powershell
+   dotnet run --project 04_Konwerter/04_Konwerter.csproj
+   ```
+5. **Samogłoski i spółgłoski**
+   ```powershell
+   dotnet run --project 05_Samogloski_Spolgloski/05_Samogloski_Spolgloski.csproj
+   ```
+6. **Suma cyfr**
+   ```powershell
+   dotnet run --project 06_Suma_Cyfr/06_Suma_Cyfr.csproj
+   ```
+7. **Odwrócenie tekstu**
+   ```powershell
+   dotnet run --project 07_Odwrocenie_Tekstu/07_Odwrocenie_Tekstu.csproj
+   ```
+8. **Zgadnij liczbę**
+   ```powershell
+   dotnet run --project 08_Zgadnij_Liczbe/08_Zgadnij_Liczbe.csproj
+   ```
+9. **Kalkulator BMI**
+   ```powershell
+   dotnet run --project 09_Kalkulator_BMI/09_Kalkulator_BMI.csproj
+   ```
+10. **Licznik znaków**
+    ```powershell
+    dotnet run --project 10_Licznik_Znakow/10_Licznik_Znakow.csproj
+    ```
+11. **System bankowy OOP**
+    ```powershell
+    dotnet run --project 11_System_Bankowy_OOP/11_System_Bankowy_OOP.csproj
+    ```
+12. **Książka adresowa OOP**
+    ```powershell
+    dotnet run --project 12_Ksiazka_Adresowa_OOP/12_Ksiazka_Adresowa_OOP.csproj
+    ```
 
 ## Gotowe programy dla Windows
 
