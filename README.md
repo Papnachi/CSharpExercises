@@ -33,4 +33,4 @@ Każdy projekt można uruchomić osobno, podając jego plik `.csproj` do `dotnet
 
 ## Gotowe programy dla Windows
 
-Pobierz `CSharpExercises-win-x64.zip` z [GitHub Releases](https://github.com/Papnachi/palindrom/releases/tag/v2.0.0), rozpakuj archiwum i uruchom plik `.exe` z folderu wybranego ćwiczenia. Ta paczka działa na Windows 64-bit i nie wymaga instalacji .NET.
+Pobierz `CSharpExercises-win-x64.zip` z [GitHub Releases](https://github.com/Papnachi/CSharpExercises/releases/tag/v2.0.0), rozpakuj archiwum i uruchom plik `.exe` z folderu wybranego ćwiczenia. Ta paczka działa na Windows 64-bit i nie wymaga instalacji .NET.
